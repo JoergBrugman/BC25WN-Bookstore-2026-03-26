@@ -1,6 +1,6 @@
 namespace GetUse.Academy.Bookstore.Interface;
 
-codeunit 50110 "Book Type Simple Impl."
+codeunit 50110 "Book Type Hardcover Impl." implements "Book Type Process"
 {
     procedure StartDeployBook()
     begin
@@ -9,6 +9,6 @@ codeunit 50110 "Book Type Simple Impl."
 
     procedure StartDeliverBook()
     begin
-        Message('Mit UPS versenden');
+        Message('Mit UPS PREMIUM versenden');
     end;
 }

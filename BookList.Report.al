@@ -17,13 +17,19 @@ report 50100 "Book - List"
             column(COMPANYNAME; CompanyProperty.DisplayName()) { }
             column(ShowNoOfPages; ShowNoOfPages) { }
         }
-        dataitem("Book"; Book)
+        dataitem("BSB Book"; Book)
         {
             RequestFilterFields = "No.", Author;
             column(No_Book; "No.") { IncludeCaption = true; }
             column(Description_Book; Description) { IncludeCaption = true; }
             column(Author_Book; Author) { IncludeCaption = true; }
             column(NoofPages_Book; "No. of Pages") { IncludeCaption = true; }
+
+            trigger OnAfterGetRecord()
+            begin
+                if not ShowNoOfPages then
+                    "No. of Pages" := 0;
+            end;
         }
     }
     requestpage

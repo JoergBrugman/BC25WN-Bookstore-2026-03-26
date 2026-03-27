@@ -28,5 +28,9 @@
   "runtime": "15.0",
   "features": [ 
     "NoImplicitWith"],
-  "resourceFolders": ["Demo/Resources/.Resources"]
+  "resourceFolders": ["Demo/Resources/.Resources"],
+  "source": {
+    "repositoryUrl": "https://github.com/JoergBrugman/BC25WN-Bookstore-2026-03-26.git",
+    "commit": "5be9525b1b1441ffebcd162af60d213890363743"
+  }
 }
